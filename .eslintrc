@@ -11,6 +11,7 @@
   },
   "parser": "@babel/eslint-parser",
   "rules": {
+    "no-prototype-builtins": "off",
     "arrow-spacing": "error",
     "block-spacing": "error",
     "curly": "error",
